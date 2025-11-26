@@ -1,0 +1,53 @@
+{
+  "name": "sha1-hulud-scanner",
+  "version": "1.0.0",
+  "description": "Security scanner for detecting Shai Hulud 2.0 compromised packages in JavaScript projects and monorepos",
+  "main": "index.js",
+  "type": "module",
+  "bin": {
+    "sha1-hulud-scan": "./bin/cli.js",
+    "sha1-hulud": "./bin/cli.js"
+  },
+  "scripts": {
+    "test": "node test/test.js",
+    "scan": "node bin/cli.js",
+    "prepublishOnly": "npm test"
+  },
+  "keywords": [
+    "security",
+    "vulnerability",
+    "scanner",
+    "sha1-hulud",
+    "supply-chain",
+    "monorepo",
+    "turborepo",
+    "yarn-workspaces",
+    "pnpm-workspaces",
+    "lerna",
+    "rush"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/sha1-hulud-scanner.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/sha1-hulud-scanner/issues"
+  },
+  "homepage": "https://github.com/yourusername/sha1-hulud-scanner#readme",
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "dependencies": {
+    "glob": "^13.0.0"
+  },
+  "devDependencies": {},
+  "files": [
+    "bin/",
+    "lib/",
+    "index.js",
+    "README.md",
+    "LICENSE"
+  ]
+}
